@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "ultimatebosses:item/summon_crystal_cult_owner"
+  }
+}

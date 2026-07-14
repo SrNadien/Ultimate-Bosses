@@ -1,0 +1,16 @@
+{
+  "structures": [
+    { "structure": "minecraft:fortress", "weight": 1 },
+    { "structure": "minecraft:bastion_remnant", "weight": 1 },
+    { "structure": "minecraft:nether_fossil", "weight": 1 }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 738291,
+    "frequency_reduction_method": "default",
+    "spread_type": "linear",
+    "spacing": 200,
+    "separation": 40,
+    "locate_offset": [0, 0, 0]
+  }
+}
